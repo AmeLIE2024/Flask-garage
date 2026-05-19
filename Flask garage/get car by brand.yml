@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: http://127.0.0.1:5050/cars/Lamborghini
+  url: http://127.0.0.1:5050/cars/brand/Lamborghini
   auth: inherit
 
 settings:

@@ -52,7 +52,7 @@ def get_car(id):
     else:
         return 'Voiture non trouvée', 404
 
-@app.route('/cars/<string:marque>', methods=['GET'])
+@app.route('/cars/brand/<string:marque>', methods=['GET'])
 def get_cars_marque(marque):
     connection = get_connection()
     cursor = connection.cursor()
